@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#dfe4e7">
+  <meta name="description" content="초록발자국 - 기후행동 실천과 탄소중립 지원 제도를 담은 인터랙티브 모바일 포털">
+  <title>초록발자국의 iPhone</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22><rect width=%2240%22 height=%2240%22 rx=%2210%22 fill=%22%2324543b%22/><path d=%22M20 33V18M20 22C12 20 9 14 9 9c7 0 11 4 11 13ZM20 26c8-1 11-7 11-13-7 0-11 5-11 13Z%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22/></svg>">
+  <link rel="stylesheet" href="phone.css">
+</head>
+<body>
+  <main id="stage">
+    <div id="device">
+      <span class="hardware left"></span><span class="hardware right"></span>
+      <div id="bezel">
+        <div id="screen">
+          <div class="wallpaper"></div>
+          <div class="status-bar"><span id="clock">9:41</span><span class="status-icons">●●●　◖　▰</span></div>
+          <div class="dynamic-island"></div>
+          <section class="lock-screen" id="lockScreen" aria-label="잠금 화면">
+            <div class="lock-date">일요일, 12월 27일</div>
+            <div class="lock-time" id="lockTime">9:41</div>
+            <div class="lock-widget">
+              <div class="weather-icon">☀️</div><div><strong>오늘의 작은 실천</strong><p>텀블러를 챙겨볼까요?</p></div><span class="widget-arrow">›</span>
+            </div>
+            <div class="lock-bottom">
+              <button class="quick-button" id="flashButton" aria-label="손전등">⌁</button>
+              <button class="unlock-button" id="unlockButton">위로 밀어 잠금 해제 <span>↑</span></button>
+              <button class="quick-button" id="cameraButton" aria-label="카메라">◉</button>
+            </div>
+          </section>
+
+          <section class="home-screen hidden" id="homeScreen" aria-label="홈 화면">
+            <div class="home-widget" id="widgetOpen">
+              <div class="widget-date"><span id="widgetMonth">12월</span><strong id="widgetDay">27</strong><small>일요일</small></div>
+              <div class="widget-message"><span class="widget-kicker">오늘의 초록 발자국</span><strong id="widgetPhrase">작은 실천이<br>지구를 바꿔요 🌱</strong><small>오늘도 지구를 위한 한 걸음</small></div>
+            </div>
+            <div class="app-grid">
+              <button class="app-icon" data-app="policies"><span class="icon-tile icon-leaf">🌿</span><span>정부 제도</span></button>
+              <button class="app-icon" data-app="action"><span class="icon-tile icon-check">✓</span><span>실천 체크</span></button>
+              <button class="app-icon" data-app="community"><span class="icon-tile icon-talk">💬</span><span>함께 나눔</span></button>
+              <button class="app-icon" data-app="about"><span class="icon-tile icon-info">🌍</span><span>초록발자국</span></button>
+              <button class="app-icon" data-app="policies"><span class="icon-tile icon-power">ϟ</span><span>에너지 혜택</span></button>
+              <button class="app-icon" data-app="action"><span class="icon-tile icon-co2">CO₂</span><span>탄소 계산</span></button>
+            </div>
+            <div class="home-dock">
+              <button class="app-icon" data-app="policies"><span class="icon-tile dock-leaf">🍃</span></button>
+              <button class="app-icon" data-app="action"><span class="icon-tile dock-check">☑</span></button>
+              <button class="app-icon" data-app="community"><span class="icon-tile dock-talk">✉</span></button>
+            </div>
+          </section>
+
+          <section class="app-view hidden" id="appView" aria-label="앱">
+            <header class="app-header">
+              <button id="backButton" class="back-button" aria-label="홈으로">‹ <span>홈</span></button>
+              <strong id="appTitle">초록발자국</strong>
+              <button id="closeButton" class="close-button" aria-label="닫기">×</button>
+            </header>
+            <div class="app-content" id="appContent"></div>
+          </section>
+          <button class="home-indicator" id="homeIndicator" aria-label="홈 화면"></button>
+        </div>
+      </div>
+    </div>
+    <p class="desktop-hint">화면을 위로 밀거나 버튼을 눌러 잠금을 해제하세요. 아이콘을 눌러 초록발자국을 둘러볼 수 있어요.</p>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="phone.js"></script>
+</body>
+</html>
